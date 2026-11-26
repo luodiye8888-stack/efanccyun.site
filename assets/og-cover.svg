@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#09090B"/>
+  <defs>
+    <radialGradient id="ogGlow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#E2C08D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogGlow)"/>
+  <rect x="42" y="42" width="1116" height="546" rx="20" fill="#111114" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+  <line x1="100" y1="128" x2="1100" y2="128" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="122" cy="88" r="10" fill="#E2C08D"/>
+  <text x="148" y="96" fill="#F4F4F5" font-family="sans-serif" font-size="24" font-weight="600">饿饭cc云官网</text>
+  <text x="910" y="95" fill="#E2C08D" font-family="sans-serif" font-size="18">旗舰级跨境网络加速</text>
+  <text x="100" y="256" fill="#F4F4F5" font-family="sans-serif" font-size="58" font-weight="700">曜石专线 · 极速秒开</text>
+  <text x="100" y="328" fill="#A1A1AA" font-family="sans-serif" font-size="28">企业级 IEPL 跨境加速通道 · 4K 超清影音 · AI 协同办公</text>
+  <rect x="100" y="396" width="248" height="62" rx="31" fill="#E2C08D"/>
+  <text x="150" y="435" fill="#09090B" font-family="sans-serif" font-size="22" font-weight="700">立即开启专线</text>
+  <text x="100" y="534" fill="#71717A" font-family="sans-serif" font-size="20">efanccyun.site · 4.9 分口碑推荐 · 全平台客户端支持</text>
+  <!-- Decorative Luxury Rings Right -->
+  <circle cx="960" cy="360" r="150" stroke="#E2C08D" stroke-opacity="0.24" stroke-width="1.5"/>
+  <circle cx="960" cy="360" r="100" stroke="#E2C08D" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="960" cy="360" r="22" fill="#E2C08D"/>
+</svg>
